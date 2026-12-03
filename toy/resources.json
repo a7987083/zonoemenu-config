@@ -457,6 +457,24 @@
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/33d887d4fe71?pwd=mkVJ"
       }
+    },
+    {
+      "name": "Telegram",
+      "group": "ios",
+      "desc": "Telegram（常简称为 TG，中文里也常叫电报或纸飞机）是一款主打跨平台云端同步、大型社群与隐私保护的即时通讯软件",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/a6bbdd1d3d79?pwd=ewkm"
+        }
+      ],
+      "id": "4b726e4f-e393-497f-91ea-4f15674dd2ca",
+      "type": "游戏",
+      "icon": "🎮",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/a6bbdd1d3d79?pwd=ewkm"
+      }
     }
   ]
 }
