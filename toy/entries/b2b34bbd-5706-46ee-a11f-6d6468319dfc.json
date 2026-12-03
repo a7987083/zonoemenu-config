@@ -1,0 +1,12 @@
+{
+  "autoId": "b2b34bbd-5706-46ee-a11f-6d6468319dfc",
+  "name": "任务大全",
+  "group": "wow",
+  "desc": "新增任务链功能\n新增快捷方式： 按住Alt + Shif再点击任务品或者任务 可以快速查询\n",
+  "linkItems": [
+    {
+      "name": "夸克网盘",
+      "url": "https://pan.quark.cn/s/33d887d4fe71?pwd=mkVJ"
+    }
+  ]
+}
