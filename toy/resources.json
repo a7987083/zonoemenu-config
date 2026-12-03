@@ -682,6 +682,24 @@
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/32a74144c358?pwd=rQAU"
       }
+    },
+    {
+      "name": "红果",
+      "group": "ios",
+      "desc": "红果短剧 7.4.5\n\n❗️❗️ 红果净化 2.2.9\n • 去广告、隐藏、液态等功能\n • 插件位于红果设置内「红果净化」\n❗️❗️ Honggo-1.5.2beta29\n插件位于设置内\n两个插件重复功能多，有问题三指长按禁用",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/395e7b8fde9f?pwd=W58P"
+        }
+      ],
+      "id": "5aa4d27f-e560-4353-b1c3-0c8a1b3a5a8b",
+      "type": "游戏",
+      "icon": "🎮",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/395e7b8fde9f?pwd=W58P"
+      }
     }
   ]
 }
