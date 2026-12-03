@@ -2,5 +2,10 @@
   "autoId": "3cbb988d-3f1f-434d-b0dd-22d3f7f9dbf9",
   "name": " 微信输入法和 豆包输入法",
   "group": "ios",
-  "desc": "豆包/微信输入法 已实现免跳转语音\n- 仅支持 iPhone 15 及以上机型\n🛰️ 微信输入法\nhttps://testflight.apple.com/join/iSTXkF4K\n\n🫘 豆包输入法\nhttps://testflight.apple.com/join/wUz8czx3"
+  "desc": "豆包/微信输入法 已实现免跳转语音\n- 仅支持 iPhone 15 及以上机型\n🛰️ 微信输入法\nhttps://testflight.apple.com/join/iSTXkF4K\n\n🫘 豆包输入法\nhttps://testflight.apple.com/join/wUz8czx3",
+  "id": "3cbb988d-3f1f-434d-b0dd-22d3f7f9dbf9",
+  "type": "游戏",
+  "icon": "🎮",
+  "tags": [],
+  "cloudProviders": "暂无"
 }
