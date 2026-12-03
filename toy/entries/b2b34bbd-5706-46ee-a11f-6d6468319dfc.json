@@ -8,5 +8,10 @@
       "name": "夸克网盘",
       "url": "https://pan.quark.cn/s/33d887d4fe71?pwd=mkVJ"
     }
-  ]
+  ],
+  "id": "b2b34bbd-5706-46ee-a11f-6d6468319dfc",
+  "type": "魔兽资源",
+  "icon": "🐢",
+  "tags": [],
+  "cloudProviders": "夸克网盘"
 }
