@@ -8,5 +8,10 @@
       "name": "夸克网盘",
       "url": "https://pan.quark.cn/s/8bf9a730ab40?pwd=3myY"
     }
-  ]
+  ],
+  "id": "366cbb09-eb06-4d27-9678-fb94fbeebb40",
+  "type": "游戏",
+  "icon": "🎮",
+  "tags": [],
+  "cloudProviders": "夸克网盘"
 }
