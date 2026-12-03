@@ -646,6 +646,24 @@
       "type": "游戏",
       "icon": "🎮",
       "tags": []
+    },
+    {
+      "name": "WQ Files",
+      "group": "ios",
+      "desc": "WQ Files 0.9.31\n🟢缓存清理工具\n🟢文件浏览器、数据备份与恢复\n🟢支持 iOS 26 - iOS 27.3 beta 1",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/f4797d0da341?pwd=qsqc"
+        }
+      ],
+      "id": "962a77e8-7770-4160-b0f0-65c4f6f719ad",
+      "type": "游戏",
+      "icon": "🎮",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/f4797d0da341?pwd=qsqc"
+      }
     }
   ]
 }
