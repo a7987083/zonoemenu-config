@@ -1,0 +1,12 @@
+{
+  "autoId": "4713b340-b3d8-4901-9e39-a5301d9700c5",
+  "name": "Palladium视频解析下载",
+  "group": "ios",
+  "desc": "由 yt-dlp、gallery-dl、ffmpeg 和 PythonKit 驱动的 iOS 设备端媒体下载器。\n\n🟢支持多个视频网站解析下载视频",
+  "linkItems": [
+    {
+      "name": "夸克网盘",
+      "url": "https://pan.quark.cn/s/f0d02a721c38?pwd=wGbz"
+    }
+  ]
+}
