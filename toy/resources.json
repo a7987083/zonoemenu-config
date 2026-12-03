@@ -475,6 +475,24 @@
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/a6bbdd1d3d79?pwd=ewkm"
       }
+    },
+    {
+      "name": "哔哩哔哩第三方客户",
+      "group": "ios",
+      "desc": "哔哩哔哩第三方客户第\n🟢UI 使用习惯更接近原生版本\n🟢最低支持 iOS 17+、Liquid Glass 和 mpv / AVPlayer",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/861188b7cdc9?pwd=vK8B"
+        }
+      ],
+      "id": "4cfc0503-0406-43fa-83ba-399122299bc4",
+      "type": "游戏",
+      "icon": "🎮",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/861188b7cdc9?pwd=vK8B"
+      }
     }
   ]
 }
