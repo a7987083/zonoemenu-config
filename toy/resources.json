@@ -601,6 +601,24 @@
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/432a61303d16?pwd=xmJ1"
       }
+    },
+    {
+      "name": "酷安",
+      "group": "ios",
+      "desc": " 酷安 S001 2.1.10\n原生 SwiftUI 酷安第三方客户端\n • 最低系统要求 iOS 26 、Liquid Glass",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/e6e8f99fe442?pwd=jwAw"
+        }
+      ],
+      "id": "31e0d879-33fc-420a-a9b8-19388b2de716",
+      "type": "游戏",
+      "icon": "🎮",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/e6e8f99fe442?pwd=jwAw"
+      }
     }
   ]
 }
