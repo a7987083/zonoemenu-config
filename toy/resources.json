@@ -755,6 +755,24 @@
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/8bf9a730ab40?pwd=3myY"
       }
+    },
+    {
+      "name": "猎人串葫芦插件",
+      "group": "wow",
+      "desc": "使用方法/tyh\n会优先选择路径上最多的怪方便增加伤害\n需要搭配我的dll才行",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/4ca87a8fee2d?pwd=dDRC"
+        }
+      ],
+      "id": "7f923073-70d4-43ee-8035-1f96762c000d",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/4ca87a8fee2d?pwd=dDRC"
+      }
     }
   ]
 }
