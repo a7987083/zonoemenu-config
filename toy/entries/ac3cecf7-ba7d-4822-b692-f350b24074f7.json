@@ -1,7 +1,7 @@
 {
   "id": "ac3cecf7-ba7d-4822-b692-f350b24074f7",
   "autoId": "ac3cecf7-ba7d-4822-b692-f350b24074f7",
-  "name": "当前目标圈",
+  "name": "乌龟服|当前目标圈",
   "group": "wow",
   "desc": "前敌对目标警戒圈估算；原版选择圈投影；可选 FuBar 入口。",
   "type": "魔兽资源",
@@ -12,6 +12,5 @@
       "name": "夸克网盘",
       "url": "https://pan.quark.cn/s/b9b5b80744c7?pwd=z6bA"
     }
-  ],
-  "tags": []
+  ]
 }
