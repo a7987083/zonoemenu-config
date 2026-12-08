@@ -791,6 +791,24 @@
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/79f33bca8a40?pwd=SzLs"
       }
+    },
+    {
+      "name": "乌龟服|自用整合包",
+      "group": "wow",
+      "desc": "一、战斗辅助（17 个）\n插件名称\t功能\nCat\t全职业一键宏、技能循环、盗贼智能转火、自动拾取\nC\t治疗施法监控及一键治疗辅助函数\nCEnemyCastBar\t敌对施法条、DoT、Debuff、BOSS技能监控\nCECB_Options\t敌对施法条配置模块\nChronometer\t法术持续时间计时器\nDamageEx\t伤害及治疗数值增强显示\nDebuffFilter\t指定 Buff、Debuff 过滤监控\nEavesDrop\t图形化战斗事件记录\nModifiedPowerAuras\t技能触发、增益及减益特效提示\nPunschrulle\t自定义施法条\nS_AlertCombat\t进入及脱离战斗提示\nS_CDRange\t技能冷却计时、距离染色\ncooline\t时间轴式技能冷却监控\nIsBuffActive\tBuff、Debuff 状态判断函数库\nBuffalo\tBuff、Debuff 显示增强及计时\nFocusFrame_TargetCastbar\t当前目标及焦点目标施法监控\nWorldBuffsTracker\t世界 Buff 跟踪及计时\n\n二、团队副本辅助（17 个）\n插件名称\t功能\nBigWigs\tBOSS 技能预警、技能倒计时\nKLHThreatMeter\tKTM 仇恨统计\nKLHThreatMeterBlizz\tKTM 头像仇恨显示扩展\nTWThreat\t乌龟服专用仇恨监控\nsRaidFrames\t团队框架\nZorlen\t团队框架及宏支持函数库\nRaidOrganizer\t团队任务分配、战术通告\nSimpleRaidTargetIcons\t快速设置团队目标标记\nKaiGuaiIndicator\t监控第一个进入战斗的玩家和目标\nNOmove\t军团镣铐机制触发后限制移动\nKneelToQueen\t皇后附近自动下跪、国王状态监测\naDF\t目标护甲、抗性及破甲状态监控\nS_WhoLoot\t监控谁打开了 BOSS 尸体\nXyTracker\t团队装备许愿及分数记录\nAtlas\t副本地图查询\nAtlasLoot\t副本及团队装备掉落查询\nAtlas-CFM\t整合副本地图、掉落、任务查询\n\n三、战斗数据统计（4 个）\n插件名称\t功能\nDPSMate\t伤害、治疗统计及战斗分析\nDPSMateExtend\t承伤、驱散、死亡、增益等扩展统计\nDPSMateExtendMore\t吸收、过量治疗、破控、活跃度等高级统计\nShaguDPS\t轻量化 DPS 统计\n\n四、职业及装备辅助（10 个）\n插件名称\t功能\nEasyUnlock\t盗贼交易界面快速开锁\nEzPoison\t盗贼毒药、磨刀石助手\nLern2Spell\t自动替换动作条上的低等级技能\nItemRack\t快速换装、饰品管理\nOutfitter\t自动换装、按场景切换装备\nSTSMmayor\t盾牌耐久监控及自动换盾\nBetterCharacterStats\t角色详细属性统计\nStatCompare\t装备属性统计及比较\nGoblinBrainwashingHelper\t地精洗脑器天赋配置备注\nSpellBookTag\t高亮法术书中已放入动作条的技能\n\n五、界面增强（18 个）\n插件名称\t功能\nEn_UnitFrames\t原版头像增强、血量预估\nFocusFrame\t焦点目标头像\nShaguPlates\t姓名板、怪物血条增强\nShaguTweaks\t原版界面综合增强\nClearFont\t游戏字体修改\nBigFootBar\t大脚自定义动作条\nzBar\t额外动作条\nzBarEx\t原版动作条接管及增强\nActionBarProfiles\t保存及加载动作条、宏、按键配置\noGlow\t装备品质颜色高亮\ndiminfo\tFPS、延迟、时间、坐标、耐久、背包等信息条\nS_MiniMap\t方形小地图增强\nS_ActionCount\t技能材料剩余数量显示\nSpecialTalent\t天赋模拟器主模块\nSpecialTalentUI\t三系天赋同时显示及交互\nSmallerRollFrames\tROLL 点窗口美化\nzTip\t鼠标提示框增强、目标抗性显示\nPlayerLinkEnhance\t玩家头像右键菜单增强、跨阵营交互\n\n六、背包及物品管理（9 个）\n插件名称\t功能\nOneBag\t背包整合\nOneBank\t银行背包整合\nOneRing\t钥匙链管理\nOneView\t离线银行及其他角色背包查询\nLootFilter\t自动拾取过滤、自动销毁指定物品、自动确认绑定\nXLoot\t拾取窗口增强\nS_ItemTip\t装等、装备评分、物品ID、库存、售价显示\nRDbItems\t物品出售给 NPC 的价格显示\nsTrade\t交易、金币及拾取记录\n\n七、商业及拍卖行（6 个）\n插件名称\t功能\nAccountant\t金币收支账本\nAdvancedTradeSkillWindow2\t专业制作界面增强、配方过滤\nAux-Addon\t拍卖行价格比较及快速上架\nBuyEmAll\t商人物品批量购买\nS_AH\t拍卖行单价显示及快速搜索\nTurtleMail\t乌龟服邮件功能增强\n\n八、任务及地图（6 个）\n插件名称\t功能\npfQuest\t任务查询、任务追踪、NPC及物品数据库\npfQuest-turtle\t乌龟服专属任务数据库扩展\nAtlasQuest\t副本任务查询\nFlightMap\t飞行路线、飞行点及地图等级显示\nS_WorldMap\t世界地图缩放、透明度调整\nYGBExchange\t自定义任务自动接取、提交及奖励选择\n\n九、聊天及社交（8 个）\n插件名称\t功能\nChatMOD\t聊天窗口增强\nCT_PlayerNotes\t好友备注\nWIM\t独立私聊窗口\nWhisperTable\t密语记录及管理\nSuperIgnore\t玩家屏蔽功能增强\nS_ChatBar\t聊天频道快速切换\nS_WhoClass\t玩家查询职业过滤\nAutomaton\t自动下马、站立、修理、出售、NPC对话等便捷操作\n\n十、宏命令增强（3 个）\n插件名称\t功能\nCleveRoidMacros\t综合增强宏，兼容多种宏命令格式\nRoid-Macros\t增强宏条件判断、鼠标悬停施法\nSuperMacro\t突破256字符宏限制、扩展宏函数\n\n十一、客户端模组配套（4 个）\n插件名称\t功能\nNampowerSettings\tNampower 技能队列及内部参数配置\nperfboostsettings\tPerfBoost 渲染距离及渲染内容配置\nUnitXP_SP3_Addon\tUnitXP SP3 模组设置界面\nInteract\tInteract 模组交互按键设置\n\n十二、整合包及核心依赖（5 个）\n插件名称\t功能\n!!GardenCenter\t凡人整合包控制台、插件管理、小地图按钮管理、客户端修复补丁\n!Libs\t公共基础函数库\nDeuceCommander\tACE2 插件统一配置管理\nWarmup\t插件内存及负载监控\n__T_PKG_FANREN\t龟壳整合包识别标记，无实际游戏功能\n\n发现功能重复的插件\n这套整合包存在比较明显的功能重叠。\n功能\t重叠插件\nDPS统计\tDPSMate、ShaguDPS\n仇恨监控\tKLHThreatMeter、TWThreat\n副本资料\tAtlas、Atlas-CFM、AtlasLoot、AtlasQuest\n增强宏\tCleveRoidMacros、Roid-Macros、SuperMacro\n动作条\tBigFootBar、zBar、zBarEx\n自动换装\tItemRack、Outfitter\n拍卖行\tAux-Addon、S_AH\n施法监控\tCEnemyCastBar、Chronometer、Punschrulle\n私聊管理\tWIM、WhisperTable\n技能冷却\tcooline、S_CDRange",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/61037930b433?pwd=ywtK"
+        }
+      ],
+      "id": "f5fbcd36-5705-4176-9818-80034f93295d",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/61037930b433?pwd=ywtK"
+      }
     }
   ]
 }
