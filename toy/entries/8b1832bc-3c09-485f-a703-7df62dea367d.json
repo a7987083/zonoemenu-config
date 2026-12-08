@@ -1,17 +1,16 @@
 {
+  "id": "8b1832bc-3c09-485f-a703-7df62dea367d",
   "autoId": "8b1832bc-3c09-485f-a703-7df62dea367d",
   "name": "乌龟服|cat 1 自动拾取",
   "group": "wow",
-  "desc": "它重命名为 AutoLoot.lua，覆盖 Cat 1代 插件原来的同名文件。\nSettings-AutoLoot 配置文件不需要修改\n在尸ti旁测试：\n/run MPAutoLoot()",
+  "desc": "https://www.geilijiasu.com/ 给梨加速器 兑换口令:zonoe\n它重命名为 AutoLoot.lua，覆盖 Cat 1代 插件原来的同名文件。\nSettings-AutoLoot 配置文件不需要修改\n在尸ti旁测试：\n/run MPAutoLoot()",
+  "type": "魔兽资源",
+  "icon": "🐢",
+  "cloudProviders": "夸克网盘",
   "linkItems": [
     {
       "name": "夸克网盘",
       "url": "https://pan.quark.cn/s/79f33bca8a40?pwd=SzLs"
     }
-  ],
-  "id": "8b1832bc-3c09-485f-a703-7df62dea367d",
-  "type": "魔兽资源",
-  "icon": "🐢",
-  "tags": [],
-  "cloudProviders": "夸克网盘"
+  ]
 }
