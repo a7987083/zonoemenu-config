@@ -36,7 +36,7 @@ def build():
         raise ValueError("resources must be an array")
     source = {}
     entry_updates = []
-    paths = sorted(ENTRIES.glob("*.json"))
+    paths = sorted(ENTRIES.rglob("*.json"))
     if not paths:
         raise ValueError("No entries found: refusing to replace the catalog")
     for path in paths:
