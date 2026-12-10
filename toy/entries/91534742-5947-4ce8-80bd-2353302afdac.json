@@ -1,0 +1,12 @@
+{
+  "autoId": "91534742-5947-4ce8-80bd-2353302afdac",
+  "name": "tiktok国外版",
+  "group": "ios",
+  "desc": "TikTok 48.1.0\n • ASJ 1.4.1 （可能会导致底栏变色，禁用即可）\n • Gtok 2.7 支持中文，设置自行选择，可能会导致英文评论无法翻译，有问题禁用即可。\n • Infinitok 0.2 beta 位于设置内\n • DeprecatedCTCarrier 禁止检测 Sim\n LoadControl 支持三指长按禁用插件\n TikTok 证书登陆方式，需绑定手机号，或者尝试先在 App Store TikTok 登录，再删除安装证书版，登录状态仍保留",
+  "linkItems": [
+    {
+      "name": "夸克网盘",
+      "url": "https://pan.quark.cn/s/e2a4fa27b4f0?pwd=jmLa"
+    }
+  ]
+}
