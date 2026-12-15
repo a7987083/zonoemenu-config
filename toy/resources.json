@@ -915,6 +915,24 @@
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/b72dafa0154a?pwd=DZp9"
       }
+    },
+    {
+      "name": "苹果游戏|泰坦之旅",
+      "group": "ios",
+      "desc": "需要自己有签名工具\n《泰坦之旅》ios版上架重游罗马激战泰坦. \n《泰坦之旅》是一款建构在古希腊罗马时代在PC平台上运行的动作RPG",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/47e966d13a6a?pwd=t9hQ"
+        }
+      ],
+      "id": "658f8f1a-ffbd-4db3-b2ab-e7ab34449523",
+      "type": "游戏",
+      "icon": "🎮",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/47e966d13a6a?pwd=t9hQ"
+      }
     }
   ]
 }
