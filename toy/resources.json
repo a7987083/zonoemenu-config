@@ -899,18 +899,18 @@
       }
     },
     {
+      "id": "08c6e556-aca2-4992-b9c9-7e6788284676",
       "name": "苹果游戏|StickmanBattlefields",
-      "group": "ios",
+      "group": "ios苹果破解游戏",
       "desc": "《Stickman Battlefields》\n是由 Djinnworks 開發的火柴人軍事射擊動作遊戲，結合了街機爽感與戰場策略元素",
+      "type": "游戏",
+      "icon": "🎮",
       "linkItems": [
         {
           "name": "夸克网盘",
           "url": "https://pan.quark.cn/s/b72dafa0154a?pwd=DZp9"
         }
       ],
-      "id": "08c6e556-aca2-4992-b9c9-7e6788284676",
-      "type": "游戏",
-      "icon": "🎮",
       "tags": [],
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/b72dafa0154a?pwd=DZp9"
