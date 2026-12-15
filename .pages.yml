@@ -41,12 +41,14 @@ content:
         required: true
         options:
           values:
-            - value: ios
-              label: iOS 游戏
-            - value: wow
-              label: 魔兽世界
-            - value: other
-              label: 其他
+            - value: "wow"
+              label: "乌龟服|其他服务资源"
+            - value: "ios"
+              label: "iOS软件|苹果软件"
+            - value: "other"
+              label: "PC电脑|综合软件"
+            - value: "ios苹果破解游戏"
+              label: "iOS游戏|苹果游戏"
       - name: desc
         label: 介绍
         type: text
