@@ -1,0 +1,17 @@
+{
+  "id": "e1c4a790-b361-4dfe-8a42-000000001344",
+  "autoId": "e1c4a790-b361-4dfe-8a42-000000001344",
+  "name": "苹果游戏|ゲーム販売店（开罗）",
+  "group": "ios苹果破解游戏",
+  "desc": "内置igamegod修改器",
+  "type": "游戏",
+  "icon": "🎮",
+  "cloudProviders": "夸克网盘",
+  "linkItems": [
+    {
+      "name": "夸克网盘",
+      "url": "https://pan.quark.cn/s/54479474e3d9?pwd=7vQv"
+    }
+  ],
+  "tags": []
+}
