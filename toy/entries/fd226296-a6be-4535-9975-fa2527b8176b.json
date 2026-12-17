@@ -1,17 +1,16 @@
 {
+  "id": "fd226296-a6be-4535-9975-fa2527b8176b",
   "autoId": "fd226296-a6be-4535-9975-fa2527b8176b",
   "name": "乌龟服|TinyTooltip｜增强鼠标悬停提示框｜1.14.2",
   "group": "wow",
   "desc": "TinyTooltip｜增强鼠标悬停提示框｜1.14.2",
+  "type": "魔兽资源",
+  "icon": "🐢",
+  "cloudProviders": "夸克网盘",
   "linkItems": [
     {
       "name": "夸克网盘",
-      "url": "https://pan.quark.cn/s/beae6bc90255?pwd=z41q"
+      "url": "https://pan.quark.cn/s/1ee65154f3fc?pwd=9J92"
     }
-  ],
-  "id": "fd226296-a6be-4535-9975-fa2527b8176b",
-  "type": "魔兽资源",
-  "icon": "🐢",
-  "tags": [],
-  "cloudProviders": "夸克网盘"
+  ]
 }
