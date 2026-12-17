@@ -2493,6 +2493,24 @@
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/e67962d94239?pwd=Z3Kb"
       }
+    },
+    {
+      "name": "乌龟服|ItemRack｜一键换装助手｜1.14.2",
+      "group": "wow",
+      "desc": "ItemRack｜一键换装助手｜1.14.2",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/ecb258744f61?pwd=cLHS"
+        }
+      ],
+      "id": "18abd9e1-6b7d-4b9c-a458-00112ee3f2a0",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/ecb258744f61?pwd=cLHS"
+      }
     }
   ]
 }
