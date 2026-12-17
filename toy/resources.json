@@ -2511,6 +2511,24 @@
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/ecb258744f61?pwd=cLHS"
       }
+    },
+    {
+      "name": "乌龟服|Outfitter｜智能装备管理｜1.14.2",
+      "group": "wow",
+      "desc": "Outfitter｜智能装备管理｜1.14.2",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/a8190ff16f73?pwd=eS2N"
+        }
+      ],
+      "id": "22ef3d9b-5cb6-401d-be6a-4e97f5a7979e",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/a8190ff16f73?pwd=eS2N"
+      }
     }
   ]
 }
