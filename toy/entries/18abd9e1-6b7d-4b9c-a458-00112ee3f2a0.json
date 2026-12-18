@@ -1,17 +1,16 @@
 {
+  "id": "18abd9e1-6b7d-4b9c-a458-00112ee3f2a0",
   "autoId": "18abd9e1-6b7d-4b9c-a458-00112ee3f2a0",
-  "name": "乌龟服|ItemRack｜一键换装助手｜1.14.2",
+  "name": "1.14.2乌龟服|ItemRack｜一键换装助手｜",
   "group": "wow",
   "desc": "ItemRack｜一键换装助手｜1.14.2",
+  "type": "魔兽资源",
+  "icon": "🐢",
+  "cloudProviders": "夸克网盘",
   "linkItems": [
     {
       "name": "夸克网盘",
       "url": "https://pan.quark.cn/s/ecb258744f61?pwd=cLHS"
     }
-  ],
-  "id": "18abd9e1-6b7d-4b9c-a458-00112ee3f2a0",
-  "type": "魔兽资源",
-  "icon": "🐢",
-  "tags": [],
-  "cloudProviders": "夸克网盘"
+  ]
 }
