@@ -1,17 +1,16 @@
 {
+  "id": "399b5cd1-4236-4adf-955e-bff51432f852",
   "autoId": "399b5cd1-4236-4adf-955e-bff51432f852",
   "name": "乌龟服|Bagnon | 背包整合增强版 | 1.14.2",
   "group": "wow",
   "desc": "Bagnon | 背包整合增强版 | 1.14.2",
+  "type": "魔兽资源",
+  "icon": "🐢",
+  "cloudProviders": "夸克网盘",
   "linkItems": [
     {
       "name": "夸克网盘",
-      "url": "https://pan.quark.cn/s/821c10366d4b?pwd=KwKb"
+      "url": "https://pan.quark.cn/s/2f3a1f55d6a8?pwd=UUYm"
     }
-  ],
-  "id": "399b5cd1-4236-4adf-955e-bff51432f852",
-  "type": "魔兽资源",
-  "icon": "🐢",
-  "tags": [],
-  "cloudProviders": "夸克网盘"
+  ]
 }
