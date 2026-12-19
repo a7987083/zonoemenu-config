@@ -2601,6 +2601,24 @@
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/9adf1356841d?pwd=7nKK"
       }
+    },
+    {
+      "name": "乌龟服|XyTracker ｜许愿助手｜1.14.2",
+      "group": "wow",
+      "desc": "乌龟服|XyTracker ｜许愿助手｜1.14.2",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/ca5883084d1c?pwd=GYyJ"
+        }
+      ],
+      "id": "287fe164-3638-4879-ac60-29fbf798bf6e",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/ca5883084d1c?pwd=GYyJ"
+      }
     }
   ]
 }
