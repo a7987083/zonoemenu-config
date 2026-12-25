@@ -2655,6 +2655,24 @@
       "links": {
         "夸克网盘": "https://pan.quark.cn/s/fc1b12ffaa7f?pwd=fS3P"
       }
+    },
+    {
+      "name": "AutoBar | 消耗品助手 | 1.14.2",
+      "group": "wow",
+      "desc": "AutoBar | 消耗品助手 | 1.14.2",
+      "linkItems": [
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/a76d83b2e651?pwd=hTJf"
+        }
+      ],
+      "id": "ca76c25d-e42f-48f6-821a-d20545df8338",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "夸克网盘": "https://pan.quark.cn/s/a76d83b2e651?pwd=hTJf"
+      }
     }
   ]
 }
