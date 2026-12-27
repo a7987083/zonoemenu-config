@@ -6,7 +6,7 @@
   "desc": "去广告，需要巨魔才可以",
   "type": "游戏",
   "icon": "🎮",
-  "cloudProviders": "夸克网盘",
+  "cloudProviders": "夸克网盘、百度网盘",
   "linkItems": [
     {
       "name": "夸克网盘",
@@ -16,5 +16,6 @@
       "name": "百度网盘",
       "url": "https://pan.baidu.com/s/1rd7S-8NCdxeLtVkXR20LZQ?pwd=s3pe"
     }
-  ]
+  ],
+  "tags": []
 }

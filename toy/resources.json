@@ -203,11 +203,16 @@
         {
           "name": "夸克网盘",
           "url": "https://pan.quark.cn/s/5617b8a97b8a?pwd=gwgC"
+        },
+        {
+          "name": "百度网盘",
+          "url": "https://pan.baidu.com/s/1rd7S-8NCdxeLtVkXR20LZQ?pwd=s3pe"
         }
       ],
       "tags": [],
       "links": {
-        "夸克网盘": "https://pan.quark.cn/s/5617b8a97b8a?pwd=gwgC"
+        "夸克网盘": "https://pan.quark.cn/s/5617b8a97b8a?pwd=gwgC",
+        "百度网盘": "https://pan.baidu.com/s/1rd7S-8NCdxeLtVkXR20LZQ?pwd=s3pe"
       }
     },
     {
