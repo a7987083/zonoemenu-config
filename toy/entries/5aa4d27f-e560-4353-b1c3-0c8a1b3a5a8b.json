@@ -6,7 +6,7 @@
   "desc": "\n❗️❗️ 红果净化 2.2.9\n • 去广告、隐藏、液态等功能\n • 插件位于红果设置内「红果净化」\n❗️❗️ Honggo-1.5.2beta29\n插件位于设置内\n两个插件重复功能多，有问题三指长按禁用",
   "type": "游戏",
   "icon": "🎮",
-  "cloudProviders": "夸克网盘",
+  "cloudProviders": "夸克网盘、百度网盘",
   "linkItems": [
     {
       "name": "夸克网盘",
@@ -16,5 +16,6 @@
       "name": "百度网盘",
       "url": "https://pan.baidu.com/s/1TV05GZhTFbwroLqy7ak2-w?pwd=c8jt"
     }
-  ]
+  ],
+  "tags": []
 }
