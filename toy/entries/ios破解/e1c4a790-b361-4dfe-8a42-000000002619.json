@@ -6,11 +6,15 @@
   "desc": "内置igamegod修改器",
   "type": "游戏",
   "icon": "🎮",
-  "cloudProviders": "夸克网盘",
+  "cloudProviders": "夸克网盘、百度网盘",
   "linkItems": [
     {
       "name": "夸克网盘",
       "url": "https://pan.quark.cn/s/80e479550a55?pwd=ifxi"
+    },
+    {
+      "name": "百度网盘",
+      "url": "https://pan.baidu.com/s/1fhW9RM35iOxYTNE4pcXTYQ?pwd=euec"
     }
   ],
   "tags": []
