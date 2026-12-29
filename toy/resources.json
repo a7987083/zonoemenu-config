@@ -3198,6 +3198,29 @@
         "百度网盘": "https://pan.baidu.com/s/1DaNGnR_o9nHjCf8S7ufVYw?pwd=qees",
         "夸克网盘": "https://pan.quark.cn/s/f00a00d8eaef?pwd=Ucmh"
       }
+    },
+    {
+      "name": "乌龟服|EN_UnitFrames | EUF 头像增强精简版 | 1.14.2",
+      "group": "wow",
+      "desc": "EN_UnitFrames | EUF 头像增强精简版 | 1.14.2",
+      "linkItems": [
+        {
+          "name": "百度网盘",
+          "url": "https://pan.baidu.com/s/1ITuWxzBU5wn1wSVxwaC5nQ?pwd=rzmm"
+        },
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/bebcaf7264f0?pwd=JeBQ"
+        }
+      ],
+      "id": "0e621b27-b1d0-42d1-8980-dcaabfc6d755",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "百度网盘": "https://pan.baidu.com/s/1ITuWxzBU5wn1wSVxwaC5nQ?pwd=rzmm",
+        "夸克网盘": "https://pan.quark.cn/s/bebcaf7264f0?pwd=JeBQ"
+      }
     }
   ]
 }
