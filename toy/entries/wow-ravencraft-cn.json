@@ -3,7 +3,7 @@
   "autoId": "22a2adb1-3f83-4f3c-8859-ef6d8b0b5ac3",
   "name": "乌鸦服 RavenCraft 启动器汉化的",
   "group": "wow",
-  "desc": "RavenCraft 启动器中文界面相关资源。请在发布前核对版本及资源授权。",
+  "desc": "RavenCraft 启动器中文界面相关资源。",
   "type": "其他",
   "icon": "🪶",
   "tags": [
@@ -11,15 +11,15 @@
     "启动器",
     "汉化"
   ],
+  "cloudProviders": "夸克网盘、百度网盘 提取码s3r5",
   "linkItems": [
     {
       "name": "夸克网盘",
       "url": "https://pan.quark.cn/s/2e16a62f520b?pwd=c3k6"
     },
     {
-      "name": "百度网盘 提取码s3r5",
+      "name": "百度网盘",
       "url": "https://pan.baidu.com/s/1Orj-j_C0VXVXPTqG5N7hVQ?pwd=s3r5"
     }
-  ],
-  "cloudProviders": "夸克网盘、百度网盘 提取码s3r5"
+  ]
 }
