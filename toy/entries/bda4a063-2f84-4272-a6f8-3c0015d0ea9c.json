@@ -1,0 +1,21 @@
+{
+  "autoId": "bda4a063-2f84-4272-a6f8-3c0015d0ea9c",
+  "name": "乌龟服|ChatMOD | 聊天增强与关键词高亮 | 1.14.2",
+  "group": "wow",
+  "desc": "ChatMOD | 聊天增强与关键词高亮 | 1.14.2",
+  "linkItems": [
+    {
+      "name": "百度网盘",
+      "url": "https://pan.baidu.com/s/1mmuImVnDQcGlxtK4QN7dhQ?pwd=ui6c"
+    },
+    {
+      "name": "夸克网盘",
+      "url": "https://pan.quark.cn/s/57fc1917bf83?pwd=d8RP"
+    }
+  ],
+  "id": "bda4a063-2f84-4272-a6f8-3c0015d0ea9c",
+  "type": "魔兽资源",
+  "icon": "🐢",
+  "tags": [],
+  "cloudProviders": "百度网盘、夸克网盘"
+}

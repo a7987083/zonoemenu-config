@@ -1,0 +1,21 @@
+{
+  "autoId": "99d992fd-77b9-4a97-a584-03e82cb5eb91",
+  "name": "乌龟服|PlayerLinkEnhance | 头像右键菜单增强 | 1.14.2",
+  "group": "wow",
+  "desc": "PlayerLinkEnhance | 头像右键菜单增强 | 1.14.2",
+  "linkItems": [
+    {
+      "name": "百度网盘",
+      "url": "https://pan.baidu.com/s/1WvNaoo-GB9Zf0-vJhElhYA?pwd=5cmr"
+    },
+    {
+      "name": "夸克网盘",
+      "url": "https://pan.quark.cn/s/74af2c13ee59?pwd=FuJg"
+    }
+  ],
+  "id": "99d992fd-77b9-4a97-a584-03e82cb5eb91",
+  "type": "魔兽资源",
+  "icon": "🐢",
+  "tags": [],
+  "cloudProviders": "百度网盘、夸克网盘"
+}

@@ -1,0 +1,21 @@
+{
+  "autoId": "e81033e9-28f1-45f6-9301-4f9639670654",
+  "name": "乌龟服|AdvancedTradeSkillWindow2 | 专业技能制作增强 | 1.14.2",
+  "group": "wow",
+  "desc": "AdvancedTradeSkillWindow2 | 专业技能制作增强 | 1.14.2",
+  "linkItems": [
+    {
+      "name": "百度网盘",
+      "url": "https://pan.baidu.com/s/1Cqqdv3oSWRKLgqVAJJzfBA?pwd=5f54"
+    },
+    {
+      "name": "夸克网盘",
+      "url": "https://pan.quark.cn/s/d630ffb3f7f5?pwd=ikpe"
+    }
+  ],
+  "id": "e81033e9-28f1-45f6-9301-4f9639670654",
+  "type": "魔兽资源",
+  "icon": "🐢",
+  "tags": [],
+  "cloudProviders": "百度网盘、夸克网盘"
+}

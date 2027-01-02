@@ -1,0 +1,21 @@
+{
+  "autoId": "a7ad3aab-cbff-4408-a37f-f9e8ca8a154d",
+  "name": "乌龟服|WIM | 独立密语聊天窗口 | 1.14.2",
+  "group": "wow",
+  "desc": "WIM | 独立密语聊天窗口 | 1.14.2",
+  "linkItems": [
+    {
+      "name": "百度网盘",
+      "url": "https://pan.baidu.com/s/1zZuxo8m-XxDNilCWsYFLmQ?pwd=q2d8"
+    },
+    {
+      "name": "夸克网盘",
+      "url": "https://pan.quark.cn/s/34309a906445?pwd=dznd"
+    }
+  ],
+  "id": "a7ad3aab-cbff-4408-a37f-f9e8ca8a154d",
+  "type": "魔兽资源",
+  "icon": "🐢",
+  "tags": [],
+  "cloudProviders": "百度网盘、夸克网盘"
+}

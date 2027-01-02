@@ -1,0 +1,21 @@
+{
+  "autoId": "2b6e9fd0-f6f0-4d46-bd3e-8abb16f684f1",
+  "name": "乌龟服|WhisperTable | 密语记录与会话管理 | 1.14.2",
+  "group": "wow",
+  "desc": "WhisperTable | 密语记录与会话管理 | 1.14.2",
+  "linkItems": [
+    {
+      "name": "百度网盘",
+      "url": "https://pan.baidu.com/s/1CbjYp87h6tlP7QqegYMDXQ?pwd=56bu"
+    },
+    {
+      "name": "夸克网盘",
+      "url": "https://pan.quark.cn/s/cf7473c227bd?pwd=shK1"
+    }
+  ],
+  "id": "2b6e9fd0-f6f0-4d46-bd3e-8abb16f684f1",
+  "type": "魔兽资源",
+  "icon": "🐢",
+  "tags": [],
+  "cloudProviders": "百度网盘、夸克网盘"
+}
