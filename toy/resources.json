@@ -3221,6 +3221,144 @@
         "百度网盘": "https://pan.baidu.com/s/1ITuWxzBU5wn1wSVxwaC5nQ?pwd=rzmm",
         "夸克网盘": "https://pan.quark.cn/s/bebcaf7264f0?pwd=JeBQ"
       }
+    },
+    {
+      "name": "乌龟服|S_ChatBar | 聊天频道快捷栏 | 1.14.2",
+      "group": "wow",
+      "desc": "S_ChatBar | 聊天频道快捷栏 | 1.14.2",
+      "linkItems": [
+        {
+          "name": "百度网盘",
+          "url": "https://pan.baidu.com/s/1zlR7boHn_RMPhGbkw7egcA?pwd=ydef"
+        },
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/5113b25dcf90?pwd=T7Lb"
+        }
+      ],
+      "id": "18fe5f20-1f25-44ca-89bc-239c2a3816d0",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "百度网盘": "https://pan.baidu.com/s/1zlR7boHn_RMPhGbkw7egcA?pwd=ydef",
+        "夸克网盘": "https://pan.quark.cn/s/5113b25dcf90?pwd=T7Lb"
+      }
+    },
+    {
+      "name": "乌龟服|WhisperTable | 密语记录与会话管理 | 1.14.2",
+      "group": "wow",
+      "desc": "WhisperTable | 密语记录与会话管理 | 1.14.2",
+      "linkItems": [
+        {
+          "name": "百度网盘",
+          "url": "https://pan.baidu.com/s/1CbjYp87h6tlP7QqegYMDXQ?pwd=56bu"
+        },
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/cf7473c227bd?pwd=shK1"
+        }
+      ],
+      "id": "2b6e9fd0-f6f0-4d46-bd3e-8abb16f684f1",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "百度网盘": "https://pan.baidu.com/s/1CbjYp87h6tlP7QqegYMDXQ?pwd=56bu",
+        "夸克网盘": "https://pan.quark.cn/s/cf7473c227bd?pwd=shK1"
+      }
+    },
+    {
+      "name": "乌龟服|PlayerLinkEnhance | 头像右键菜单增强 | 1.14.2",
+      "group": "wow",
+      "desc": "PlayerLinkEnhance | 头像右键菜单增强 | 1.14.2",
+      "linkItems": [
+        {
+          "name": "百度网盘",
+          "url": "https://pan.baidu.com/s/1WvNaoo-GB9Zf0-vJhElhYA?pwd=5cmr"
+        },
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/74af2c13ee59?pwd=FuJg"
+        }
+      ],
+      "id": "99d992fd-77b9-4a97-a584-03e82cb5eb91",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "百度网盘": "https://pan.baidu.com/s/1WvNaoo-GB9Zf0-vJhElhYA?pwd=5cmr",
+        "夸克网盘": "https://pan.quark.cn/s/74af2c13ee59?pwd=FuJg"
+      }
+    },
+    {
+      "name": "乌龟服|WIM | 独立密语聊天窗口 | 1.14.2",
+      "group": "wow",
+      "desc": "WIM | 独立密语聊天窗口 | 1.14.2",
+      "linkItems": [
+        {
+          "name": "百度网盘",
+          "url": "https://pan.baidu.com/s/1zZuxo8m-XxDNilCWsYFLmQ?pwd=q2d8"
+        },
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/34309a906445?pwd=dznd"
+        }
+      ],
+      "id": "a7ad3aab-cbff-4408-a37f-f9e8ca8a154d",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "百度网盘": "https://pan.baidu.com/s/1zZuxo8m-XxDNilCWsYFLmQ?pwd=q2d8",
+        "夸克网盘": "https://pan.quark.cn/s/34309a906445?pwd=dznd"
+      }
+    },
+    {
+      "name": "乌龟服|ChatMOD | 聊天增强与关键词高亮 | 1.14.2",
+      "group": "wow",
+      "desc": "ChatMOD | 聊天增强与关键词高亮 | 1.14.2",
+      "linkItems": [
+        {
+          "name": "百度网盘",
+          "url": "https://pan.baidu.com/s/1mmuImVnDQcGlxtK4QN7dhQ?pwd=ui6c"
+        },
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/57fc1917bf83?pwd=d8RP"
+        }
+      ],
+      "id": "bda4a063-2f84-4272-a6f8-3c0015d0ea9c",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "百度网盘": "https://pan.baidu.com/s/1mmuImVnDQcGlxtK4QN7dhQ?pwd=ui6c",
+        "夸克网盘": "https://pan.quark.cn/s/57fc1917bf83?pwd=d8RP"
+      }
+    },
+    {
+      "name": "乌龟服|AdvancedTradeSkillWindow2 | 专业技能制作增强 | 1.14.2",
+      "group": "wow",
+      "desc": "AdvancedTradeSkillWindow2 | 专业技能制作增强 | 1.14.2",
+      "linkItems": [
+        {
+          "name": "百度网盘",
+          "url": "https://pan.baidu.com/s/1Cqqdv3oSWRKLgqVAJJzfBA?pwd=5f54"
+        },
+        {
+          "name": "夸克网盘",
+          "url": "https://pan.quark.cn/s/d630ffb3f7f5?pwd=ikpe"
+        }
+      ],
+      "id": "e81033e9-28f1-45f6-9301-4f9639670654",
+      "type": "魔兽资源",
+      "icon": "🐢",
+      "tags": [],
+      "links": {
+        "百度网盘": "https://pan.baidu.com/s/1Cqqdv3oSWRKLgqVAJJzfBA?pwd=5f54",
+        "夸克网盘": "https://pan.quark.cn/s/d630ffb3f7f5?pwd=ikpe"
+      }
     }
   ]
 }
